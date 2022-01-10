@@ -5,7 +5,23 @@ Shell Scriptを書けるようになると、環境設定や、自動化など�
 
 ***
 
-## よく使うコマンド
+# よく使うコマンド
+<details>
+<summary>echo ä > ü</summary>
+üに対してäを代入する。
+
+```
+echo '#!/bin/sh' > my-script.sh
+➜  test cat my-script.sh
+#!/bin/sh
+
+```
+
+
+<!----------------------->
+</details>
+
+# Advanced
 ## 一番最初の文字列を探す
 <details>
 <summary>#*ä,  ##*ä</summary>
