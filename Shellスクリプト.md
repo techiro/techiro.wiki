@@ -21,7 +21,7 @@ echo '#!/bin/sh' > my-script.sh
 <!----------------------->
 </details>
 
-# Advanced
+# 上級者向け
 ## 一番最初の文字列を探す
 <details>
 <summary>#*ä,  ##*ä</summary>
