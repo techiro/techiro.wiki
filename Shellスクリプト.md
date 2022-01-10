@@ -5,6 +5,33 @@ Shell Scriptを書けるようになると、環境設定や、自動化など�
 
 ***
 
+# よくあるミス
+## permission denied chmod
+シェルを実行する権限がない。→権限を付加する必要あり。
+
+```zsh
+#形式
+chmod  権限設定　 ファイルパス
+#        744     test.txt
+```
+|0|1|2|3|4|5|6|7|
+|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|
+|---|--x|-w-|-wx|r--|r-x|rw-|rwx|
+
+zsh:これだけ覚えればOK
+```
+4 2 1
+r w x
+```
+
+|所有者権限|グループ権限|その他のユーザーの権限|
+|:--:|:--:|:--:|
+
+```
+zsh: permission denied: ./my-script.sh
+```
+`chmod a+rx my-script.sh`を実行する。
+
 # よく使うコマンド
 <details>
 <summary>echo ä > ü</summary>
