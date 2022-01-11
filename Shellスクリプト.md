@@ -127,6 +127,55 @@ zsh: permission denied: ./my-script.sh
 ***
 # よく使うコマンド
 
+
+<details>
+<summary>grep ä</summary>
+現在地からäの文字列を検索する。
+</details>
+
+<details>
+<summary>入力と出力 read echo '>>' </summary>
+
+## 入力
+readとecho
+
+### リダイレクションとパイプ
+コマンドの実行結果は通常、標準出力であるディスプレイに出力される。この実行結果はリダイレクション(>、>>)やパイプ(|)を使用することにより、ディスプレイではなくテキストファイルやコマンドに対して出力するように切り替えることができる。
+
+>また、リダイレクションはコマンドの出力先をテキストファイルに切り替える以外にも、これとは逆にコマンドへの入力元をテキストファイルに切り替えることもできる。
+
+### リダイレクション
+
+|コマンド|操作|
+|:--:|:--:|
+|>|コマンドの出力を file へ上書きする|
+|>>|コマンドの出力を file へ追記する|
+
+```zsh
+command > file
+```
+
+```zsh
+read -p "数を入れて。" int1
+echo "あなたが入力したのは$int1ですね"
+```
+
+
+
+</details>
+
+<summary>cat ä</summary>
+CLI上にファイルの中身を表示
+
+```zsh
+cat ä
+# helloworldファイルからhelloworldを検索
+cat /tmp/helloworld | grep "helloworld"
+<!----------------------->
+```
+
+</details>
+
 <details>
 <summary>echo ä > ü</summary>
 üに対してäを代入する。
