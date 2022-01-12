@@ -8,7 +8,8 @@ Shell Scriptを書けるようになると、環境設定や、自動化など�
 # よくあるミス
 ## permission denied chmod
 シェルを実行する権限がない。→権限を付加する必要あり。
-
+参考
+https://github.com/techiro/techiro/wiki/chmod%E4%BD%BF%E3%81%84%E6%96%B9
 ***
 # よく使うコマンド
 
