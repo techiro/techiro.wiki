@@ -29,9 +29,16 @@ echo $?
 
 <details>
 <summary>grep ä</summary>
-現在地からäの文字列を検索する。
+指定したファイルからäの文字列を検索する。
 </details>
 
+マッチングした行を出力する
+sample.fa ファイル中に文字列 TNK_ を含む行を検索し、マッチングすればそれを出力する。
+```zsh
+grep -n "TNK_" sample.fa
+```
+参考
+https://bi.biopapyrus.jp/os/linux/grep.html
 <details>
 <summary>入力と出力 read echo '>>' </summary>
 
