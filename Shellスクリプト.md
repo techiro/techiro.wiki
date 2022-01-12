@@ -13,6 +13,19 @@ https://github.com/techiro/techiro/wiki/chmod%E4%BD%BF%E3%81%84%E6%96%B9
 ***
 # よく使うコマンド
 
+## Shellコマンド確認時
+`.`はフォルダを指す。
+### > 確認時
+```zsh
+echo aaa > .
+echo $?
+1
+
+cat . > file.txt
+echo $?
+1
+```
+
 
 <details>
 <summary>grep ä</summary>
@@ -24,6 +37,17 @@ https://github.com/techiro/techiro/wiki/chmod%E4%BD%BF%E3%81%84%E6%96%B9
 
 ## 入力
 readとecho
+
+## read ä <<<"$LANG"
+環境変数やShell変数を読み込む。
+
+```zsh
+read test <<<"$LANG"
+$test
+echo $test
+ja_JP.UTF-8
+```
+
 
 ### リダイレクションとパイプ
 コマンドの実行結果は通常、標準出力であるディスプレイに出力される。この実行結果はリダイレクション(>、>>)やパイプ(|)を使用することにより、ディスプレイではなくテキストファイルやコマンドに対して出力するように切り替えることができる。
@@ -114,3 +138,85 @@ https://qiita.com/yana1316/items/542dd4f787779d154f45
 </details>
 
 ***
+
+
+### 終了値 (exit-status)
+0が成功、1以上の値はエラー。
+|コード|意味|
+|---|---|
+|0|正常終了|
+|1|コマンド行引数が正しくないための失敗。|
+|2|ビルトインコマンドの誤用|
+| 126 | コマンドを実行できなかった（実行権限がなかった） |
+| 127 | コマンドが見つからなかった |
+| 128 | exit に不正な値を渡した（例えば浮動小数点数） |
+| 128+n | シグナル n で終了 |
+| 255 | 範囲外の終了ステータス |
+
+### 異常終了時の値を確認 echo $?
+```zsh
+export --help
+export: bad option: -e
+zsh: exit 1
+➜  ~ echo $?
+1
+```
+
+```zsh
+#!/bin/bash
+
+# カレントディレクトリ内に foo ディレクトリが存在するか？
+if [ -d ./foo ]; then
+  echo "ディレクトリが存在します。"
+  exit 0
+else
+  echo "ディレクトリが存在しません。"
+  exit 1
+fi
+```
+
+### パイプの終了コード
+
+```
+exit 2 | exit 1 | exit 0
+echo ${PIPESTATUS[@]}
+2 1 0
+```
+PIPESTATUSという配列変数で取得できます。https://qiita.com/zackey2/items/1221d44ab4ced84dad1c
+
+
+### rm -f foo 終了コードの注意点
+rm -f (強制削除) の終了ステータスは **常に「0」** となるため、&& や || を使用してコマンドを連結しても狙い通りの結果にはならない。
+
+## 配列引数の取り扱い方 [@]
+zsh→配列0番目には値が入っていない。
+bash,sh→配列0番目には値が入っている。
+
+```zsh
+a=(2 4 6)
+echo ${a}
+2 4 6
+echo ${a[0]}
+
+➜  ~ echo ${a[1]}
+2
+```
+
+```bash
+a=(2 4 6)
+echo ${a}
+2 4 6
+echo ${a[0]}
+2
+➜  ~ echo ${a[1]}
+4
+```
+
+全ての要素を出力
+```zsh
+➜  ~ echo ${a[@]}
+2 4 6
+➜  ~ echo ${#a[@]}
+3
+```
+
