@@ -26,7 +26,6 @@ echo $?
 1
 ```
 
-
 <details>
 <summary>grep ä</summary>
 指定したファイルからäの文字列を検索する。
@@ -227,3 +226,36 @@ echo ${a[0]}
 3
 ```
 
+
+## pbcopy クリップボードにコピー
+標準出力を受け取ってクリップボードにコピーするコマンド
+label: cp, copy
+```zsh
+echo 'Hello, World!' | pbcopy
+```
+
+## pbpaste クリップボードからペースト
+標準入力をクリップボードから受け取るコマンド
+```zsh
+pbpaste
+# Hello, World!
+```
+
+
+>Finder のコマンド　⌘command + ⇧shift + G
+
+
+## base64エンコード デコード
+ファイルをエンコード・デコード
+```zsh
+base64 foo.dat # エンコード
+base64 -d foo.txt # デコード
+```
+
+文字列をエンコード・デコード
+```zsh
+echo -n "giraffi" | base64
+Z2lyYWZmaQ==
+echo -n Z2lyYWZmaQ== | base64 -D
+giraffi
+```
