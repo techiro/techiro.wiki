@@ -234,6 +234,21 @@ label: cp, copy
 echo 'Hello, World!' | pbcopy
 ```
 
+## cpコマンド
+ファイルをコピーする
+```zsh
+cp -r /Users/yana1316/Documents/hoge /Users/yana1316/Documents/foo
+```
+なので、このエイリアスを無効にすれば -f オプションが有効になるのですが、デフォルトの設定を変えてしまうのはそれはそれで怖い。。
+
+-f を付ける時だけ cp コマンドの頭に \（￥あるいはバックスラッシュ） を付けて実行する。
+>コマンドの頭に \ を付けると、その時だけエイリアスが無効になる。
+```
+\cp -f a.txt b.txt
+```
+
+### （上書きコピー完了）
+
 ## pbpaste クリップボードからペースト
 標準入力をクリップボードから受け取るコマンド
 ```zsh
@@ -259,3 +274,26 @@ Z2lyYWZmaQ==
 echo -n Z2lyYWZmaQ== | base64 -D
 giraffi
 ```
+
+
+
+## エイリアスの無効化
+CIツールを使うときにユーザーの操作(Y/N)が必要な場合が出てくると、処理が進まなくなる。
+それを防ぐために、エイリアスを無効にする。
+
+ \バックスラッシュで無効化
+
+ ### testフォルダを強制的に削除する例
+```zsh
+rm -r test
+examine files in directory test? y
+remove test? y
+```
+shellが質問を出すので、無効化する。
+```zsh
+#-fコマンドを利用する場合
+rm -rf test
+#\コマンドを利用する場合
+\rm -r test
+```
+

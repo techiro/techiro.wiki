@@ -39,3 +39,14 @@ exit 128
 ```
 git push --set-upstream origin develop
 ```
+
+
+## リモートブランチを削除
+
+```
+cd your_project
+ 4110  git remote rm origin
+ 4111  git remote -
+ 4112  git remote -v
+ 4113  git remote add origin https://github.com/name/your_project.git
+ ```
