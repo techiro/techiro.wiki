@@ -23,11 +23,14 @@ Kotlin Gradleをバージョンアップする必要がある。
 Failed to apply plugin [id 'kotlin-android']
 > The current Gradle version 5.6.2 is not compatible with the Kotlin Gradle plugin. Please use Gradle 6.1.1 or newer, or the previous version of the Kotlin plugin.
 ```
+
 android/gradle/wrapper/gradle-wrapper.properties内
 ```
 -   distributionUrl=https\://services.gradle.org/distributions/gradle-5.6.2-all.zip
 -   distributionUrl=https\://services.gradle.org/distributions/gradle-6.1.1-all.zip
+```
 
 
-
-参考: https://minpro.net/flutter-2-10-your-project-requires-a-newer-version-of-the-kotlin-gradle-plugin
+参考:
+- https://minpro.net/flutter-2-10-your-project-requires-a-newer-version-of-the-kotlin-gradle-plugin
+- https://stackoverflow.com/questions/62147493/minimum-supported-gradle-version-is-6-1-1-current-version-is-5-6-4#:~:text=I-,faced%20this%20error.,-so%20I%20added
