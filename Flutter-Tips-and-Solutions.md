@@ -40,3 +40,8 @@ android/gradle/wrapper/gradle-wrapper.properties内
 Flutter flavorの設定やFirebaseなどの設定でエラーが頻出する。
 - Derived Dataの削除 →Devcleanerなどのアプリを使ってキャッシュをクリア
 
+- shellを正常に実行できているか？
+いろんなブログ記事を参考にしてshellを作成するときに、コマンドをそれぞれ実行することが重要。
+例えば、ファイルに追記、上書きするコマンド `echo "$SRCROOT" >$SRCROOT/log.txt'これは、実行環境によっては、実行できない。
+zsh: file exists: **/log.txt
+https://www.travelhacks.tokyo/entry/stdout-overwrite
