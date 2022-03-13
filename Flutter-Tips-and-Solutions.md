@@ -34,3 +34,9 @@ android/gradle/wrapper/gradle-wrapper.properties内
 参考:
 - https://minpro.net/flutter-2-10-your-project-requires-a-newer-version-of-the-kotlin-gradle-plugin
 - https://stackoverflow.com/questions/62147493/minimum-supported-gradle-version-is-6-1-1-current-version-is-5-6-4#:~:text=I-,faced%20this%20error.,-so%20I%20added
+
+
+## xcodeBuild エラーを解消する
+Flutter flavorの設定やFirebaseなどの設定でエラーが頻出する。
+- Derived Dataの削除 →Devcleanerなどのアプリを使ってキャッシュをクリア
+
