@@ -45,3 +45,8 @@ Flutter flavorの設定やFirebaseなどの設定でエラーが頻出する。
 例えば、ファイルに追記、上書きするコマンド `echo "$SRCROOT" >$SRCROOT/log.txt'これは、実行環境によっては、実行できない。
 zsh: file exists: **/log.txt
 https://www.travelhacks.tokyo/entry/stdout-overwrite
+zshの設定で修正できる。clobberの設定が原因っぽい。
+```
+setopt clobber
+```
+https://qiita.com/b4b4r07/items/3779fc3ab98b918c7711
