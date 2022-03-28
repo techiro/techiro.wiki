@@ -1,4 +1,4 @@
-## blackholeのインストール
+## Blackholeのインストール
 
 ```
 brew install --cask blackhole
@@ -8,7 +8,7 @@ brew install --cask blackhole
 obsのインストール
 https://obsproject.com/ja/download
 
-## blackholeの設定
+## Blackholeの設定
 消音になっていないか確認
 
 <img src="https://user-images.githubusercontent.com/35694946/160351580-661d59d7-547b-4c3a-b038-318c19955015.png" width="30%"/>
@@ -19,10 +19,10 @@ https://obsproject.com/ja/download
 1. Application→Audio MIDI設定.app
 2. 左下の+ボタンから複数出力装置を作成
 3. 音声を出力したい装置を選択
-今回は、blackhole側と、ユーザー側に出力したいので2つのデバイスを選択
+今回は、Blackhole側と、ユーザー側に出力したいので2つのデバイスを選択
 
 ```
-- blackhole16ch (音ズレが発生するらしいので✅)
+- Blackhole16ch (音ズレが発生するらしいので✅)
 - 外部ヘッドホン(ここは自由に選択。内蔵スピーカーでもOK)
 ```
 
