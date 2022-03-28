@@ -16,12 +16,16 @@ https://obsproject.com/ja/download
 
 
 ## ミキサーを作成する
-Application→Audio MIDI設定.app
-左下の+ボタンから複数出力装置を作成
-音声を出力したい装置を選択
+1. Application→Audio MIDI設定.app
+2. 左下の+ボタンから複数出力装置を作成
+3. 音声を出力したい装置を選択
 今回は、blackhole側と、ユーザー側に出力したいので2つのデバイスを選択
+
+```
 - blackhole16ch
 - 外部ヘッドホン(ここは自由に選択。内蔵スピーカーでもOK)
+```
+
 <img src="https://user-images.githubusercontent.com/35694946/160351470-d4fa97e6-f1b2-437f-a57d-2055462c3d80.png" width="30%"/>
 
 
@@ -38,5 +42,9 @@ OBS→設定(Preferences ,+⌘ )
 
 ### OBSの録画設定を確認
 - 自動的にmp4に再多重化を選択
-<img width="981" alt="スクリーンショット 2022-03-28 16 57 58" src="https://user-images.githubusercontent.com/35694946/160352796-f2b21113-ddb2-4969-a39f-90edfd34d4d5.png">
+<img src="https://user-images.githubusercontent.com/35694946/160352796-f2b21113-ddb2-4969-a39f-90edfd34d4d5.png" width="30%"/>
 
+
+### 参考文献
+- https://pc.watch.impress.co.jp/docs/column/yajiuma-mini-review/1262744.html
+- https://blog.withachristianwife.com/2020/06/10/recording-zoom-meetings/
