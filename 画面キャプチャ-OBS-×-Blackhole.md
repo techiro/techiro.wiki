@@ -22,7 +22,7 @@ https://obsproject.com/ja/download
 今回は、Blackhole側と、ユーザー側に出力したいので2つのデバイスを選択
 
 ```
-- Blackhole16ch (音ズレが発生するらしいので✅)
+- Blackhole16ch (音ズレが発生するらしいので補正にも✅)
 - 外部ヘッドホン(ここは自由に選択。内蔵スピーカーでもOK)
 ```
 
