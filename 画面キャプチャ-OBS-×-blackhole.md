@@ -15,7 +15,7 @@ https://obsproject.com/ja/download
 
 
 
-##　ミキサーを作成する
+## ミキサーを作成する
 Application→Audio MIDI設定.app
 左下の+ボタンから複数出力装置を作成
 音声を出力したい装置を選択
@@ -25,13 +25,13 @@ Application→Audio MIDI設定.app
 <img src="https://user-images.githubusercontent.com/35694946/160351470-d4fa97e6-f1b2-437f-a57d-2055462c3d80.png" width="30%"/>
 
 
-##obsの設定
-### OBS→設定(Preferences ,+⌘ )
+## obsの設定
+OBS→設定(Preferences ,+⌘ )
 
 <img src="https://user-images.githubusercontent.com/35694946/160350463-3a65fe49-6769-4bde-b817-b3f5bdc9cf94.png" width="30%"/>
 
-### デスクトップ音声→mac内で流れている音声
-マイク→自分のマイク音声（音声が要らない場合はミュートに設定）
+- デスクトップ音声: mac内で流れている音声
+- マイク: 自分のマイク音声（音声が要らない場合はミュートに設定）
 
 <img src="https://user-images.githubusercontent.com/35694946/160350479-0f994bc2-b3f5-4705-919a-a2d1ab89f3da.png" width="30%"/>
 
