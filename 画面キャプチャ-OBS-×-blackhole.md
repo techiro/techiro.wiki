@@ -22,20 +22,25 @@ https://obsproject.com/ja/download
 今回は、blackhole側と、ユーザー側に出力したいので2つのデバイスを選択
 
 ```
-- blackhole16ch
+- blackhole16ch (音ズレが発生するらしいので✅)
 - 外部ヘッドホン(ここは自由に選択。内蔵スピーカーでもOK)
 ```
+
+4. マスター装置は、外部ヘッドホンに設定
 
 <img src="https://user-images.githubusercontent.com/35694946/160351470-d4fa97e6-f1b2-437f-a57d-2055462c3d80.png" width="30%"/>
 
 
 ## obsの設定
 OBS→設定(Preferences ,+⌘ )
+以下の設定を修正
 
-<img src="https://user-images.githubusercontent.com/35694946/160350463-3a65fe49-6769-4bde-b817-b3f5bdc9cf94.png" width="30%"/>
-
+```
 - デスクトップ音声: mac内で流れている音声
 - マイク: 自分のマイク音声（音声が要らない場合はミュートに設定）
+```
+<img src="https://user-images.githubusercontent.com/35694946/160350463-3a65fe49-6769-4bde-b817-b3f5bdc9cf94.png" width="30%"/>
+
 
 <img src="https://user-images.githubusercontent.com/35694946/160350479-0f994bc2-b3f5-4705-919a-a2d1ab89f3da.png" width="30%"/>
 
