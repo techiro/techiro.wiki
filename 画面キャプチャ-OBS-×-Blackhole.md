@@ -1,8 +1,17 @@
 ## Blackholeのインストール
 
 ```
+brew install blackhole-16ch
+```
+
+以下のコマンドは非推奨22'03/28時点
+intelチップでもバージョンが変わってインストールできない可能性があるため、公式ドキュメントを要確認。
+https://github.com/ExistentialAudio/BlackHole
+```
 brew install --cask blackhole
 ```
+
+
 ※ターミナルを再起動
 
 obsのインストール
@@ -52,5 +61,6 @@ OBS→設定(Preferences ,+⌘ )
 
 
 ### 参考文献
+- M1チップマックで参考にした記事 https://www.avtouchbar.com/blackhole-m1-macs/
 - https://pc.watch.impress.co.jp/docs/column/yajiuma-mini-review/1262744.html
 - https://blog.withachristianwife.com/2020/06/10/recording-zoom-meetings/
