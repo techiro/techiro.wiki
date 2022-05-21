@@ -25,3 +25,10 @@ Markdown: Rename reference links
 
 
 ### 参考 https://code.visualstudio.com/updates/v1_67
+
+
+## エディタレイアウトの垂直水平を切り替える
+⌘ + ⌥ + 0 
+
+## 禅モードに切り替え
+⌘ + K + Z
