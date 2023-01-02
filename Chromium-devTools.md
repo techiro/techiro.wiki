@@ -8,3 +8,6 @@
 document.designMode = 'on'
 ```
 を入力すると、デザインモードになる。
+
+<img width="1013" alt="スクリーンショット 2023-01-02 21 28 58" src="https://user-images.githubusercontent.com/35694946/210231885-0001d2b7-1b56-409f-bbd6-449599a05d23.png">
+
