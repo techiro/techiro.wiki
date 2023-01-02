@@ -103,6 +103,11 @@ echo '#!/bin/sh' > my-script.sh
 
 ```
 
+## 環境変数を出力
+
+```
+printenv
+```
 
 <!----------------------->
 </details>
