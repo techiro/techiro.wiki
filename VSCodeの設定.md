@@ -26,6 +26,8 @@ https://www.vscheatsheet.com/
 Markdown: Rename reference links
 ![image](https://user-images.githubusercontent.com/35694946/168281476-81815094-e679-4e33-8089-efc820b822a3.png)
 
+## F3 次の検索文字列にジャンプする
+検索したい文字列を選択してF3を叩く
 
 ### 参考 https://code.visualstudio.com/updates/v1_67
 
