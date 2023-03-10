@@ -27,8 +27,25 @@ Markdown: Rename reference links
 ### 参考 https://code.visualstudio.com/updates/v1_67
 
 
+## チートシートっぽい記事 https://qiita.com/y-tsutsu/items/337aa2ef4fec160a23b4
+
 ## エディタレイアウトの垂直水平を切り替える
 ⌘ + ⌥ + 0 
 
 ## 禅モードに切り替え
 ⌘ + K + Z
+
+## ターミナルを開くコマンド
+
+
+キー | 操作
+-- | --
+Ctrl+Shift+P, F1 | コマンドパレットを表示
+Ctrl+P | クイックオープンを表示
+
+Ctrl+T | ワークスペース内のすべてのシンボルを表示
+-- | --
+Ctrl+G | 指定行番号に移動
+Ctrl+P | 指定ファイルに移動（クイックオープン）
+Ctrl+Shift+O | ファイル内のシンボルを表示
+
