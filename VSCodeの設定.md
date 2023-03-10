@@ -31,17 +31,15 @@ Markdown: Rename reference links
 
 ### 参考 https://code.visualstudio.com/updates/v1_67
 
-
 ## チートシートっぽい記事 https://qiita.com/y-tsutsu/items/337aa2ef4fec160a23b4
 
-## エディタレイアウトの垂直水平を切り替える
-⌘ + ⌥ + 0 
+## ⌘ + ⌥ + 0 エディタレイアウトの垂直水平を切り替える
 
-## 禅モードに切り替え
-⌘ + K + Z
 
-## ターミナルを開くコマンド
+## ⌘ + K + Z　禅モードに切り替え
 
+
+## ⌃ + ` デバックコンソールを表示/非表示
 
 キー | 操作
 -- | --
