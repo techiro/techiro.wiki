@@ -15,6 +15,9 @@ npm install -g cspell
 }
 ```
 
+## コマンドを可視化
+https://www.vscheatsheet.com/
+
 ## Shift + Click
 ブレイクポイントを一時的に無効・有効化
 ![image](https://user-images.githubusercontent.com/35694946/168280750-8953ed64-a5b6-4f43-8e49-34a9a2be4f79.png)
