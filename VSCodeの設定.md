@@ -41,6 +41,8 @@ Markdown: Rename reference links
 
 ## ⌃ + ` デバックコンソールを表示/非表示
 
+## ⌘ + Shift + E  現在のフォルダに移動
+
 キー | 操作
 -- | --
 Ctrl+Shift+P, F1 | コマンドパレットを表示
