@@ -43,6 +43,8 @@ Markdown: Rename reference links
 
 ## ⌘ + Shift + E  現在のフォルダに移動
 
+## ⌘ + ⌥ + (← + →) 前後のファイルに移動
+
 キー | 操作
 -- | --
 Ctrl+Shift+P, F1 | コマンドパレットを表示
