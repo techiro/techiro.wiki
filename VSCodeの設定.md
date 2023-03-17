@@ -45,6 +45,9 @@ Markdown: Rename reference links
 
 ## ⌘ + ⌥ + (← + →) 前後のファイルに移動
 
+## ⌃ - 前に戻る
+
+## ⌃ ⇧ - 次に進む
 キー | 操作
 -- | --
 Ctrl+Shift+P, F1 | コマンドパレットを表示
