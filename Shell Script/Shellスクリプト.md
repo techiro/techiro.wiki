@@ -39,6 +39,7 @@ grep -n "TNK_" sample.fa
 参考
 https://bi.biopapyrus.jp/os/linux/grep.html
 <details>
+
 <summary>入力と出力 read echo '>>' </summary>
 
 ## 入力
@@ -280,15 +281,13 @@ echo -n Z2lyYWZmaQ== | base64 -D
 giraffi
 ```
 
-
-
 ## エイリアスの無効化
 CIツールを使うときにユーザーの操作(Y/N)が必要な場合が出てくると、処理が進まなくなる。
 それを防ぐために、エイリアスを無効にする。
 
  \バックスラッシュで無効化
 
- ### testフォルダを強制的に削除する例
+### testフォルダを強制的に削除する例
 ```zsh
 rm -r test
 examine files in directory test? y
@@ -302,3 +301,26 @@ rm -rf test
 \rm -r test
 ```
 
+<details>
+<summary>lessコマンド</summary>
+`less`コマンドは、ファイルの中身をページ単位でスクロール表示するために使用されます。
+`less`コマンドは、大きなファイルを開くときや、出力が長いコマンドの出力を見るときなどに特に便利です。
+`less`コマンドを実行すると、ファイルの先頭が表示され、上下の矢印キーでスクロールすることができます。`qキー`で終了します。
+
+```sh
+less filename
+```
+
+</details>
+
+<details>
+<summary>headコマンド</summary>
+headコマンドは、ファイルの先頭の数行を表示するために使用されます。
+headコマンドを使用すると、大きなファイルの中身を素早く確認することができます。
+filenameには、表示したいファイル名を指定します。headコマンドを実行すると、ファイルの先頭からデフォルトで10行が表示されます。-nオプションを使って表示する行数を変更することができます。例えば、以下のコマンドは、ファイルの先頭から5行を表示します。
+
+```
+head -n 5 filename
+```
+
+</details>
