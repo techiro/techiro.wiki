@@ -29,6 +29,10 @@ Markdown: Rename reference links
 ## F3 次の検索文字列にジャンプする
 検索したい文字列を選択してF3を叩く
 
+## 型を表示
+⌃control + ⌥ option
+
+
 ### 参考 https://code.visualstudio.com/updates/v1_67
 
 ## チートシートっぽい記事 https://qiita.com/y-tsutsu/items/337aa2ef4fec160a23b4
