@@ -9,6 +9,11 @@
 https://github.com/User/packages/compare/V1...V2
 ```
 
+## PR検索
+```
+is:pr freezed is:closed 
+```
+
 まとめ
 
 <img width="774" alt="image" src="https://user-images.githubusercontent.com/35694946/180139720-6cee28b7-da9f-4411-9cf5-ce8a50963b79.png">
