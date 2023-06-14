@@ -1,3 +1,7 @@
+## 不具合かも？
+- terminal.integrated.inheritEnvをOFFにしたので、経過を観察する(2023/06/15時点)
+![image](https://github.com/techiro/techiro/assets/35694946/f237e5e5-3506-429c-9986-088354ef4b2a)
+
 ## スペルチェック
 cSpell
 
