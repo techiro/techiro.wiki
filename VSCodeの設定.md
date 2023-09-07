@@ -59,4 +59,5 @@ Markdown: Rename reference links
 |  Ctrl+G  |  指定行番号に移動  |
 |  Ctrl+P  |  指定ファイルに移動（クイックオープン）  |
 |  Ctrl+Shift+O  |  ファイル内のシンボルを表示  |
+|  shift+fn+⌥+F12  |  すべての参照を検索  |
 
