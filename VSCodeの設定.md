@@ -62,3 +62,7 @@ Markdown: Rename reference links
 | ⌘+Shift+O | ファイル内のシンボルを表示 |
 | shift+fn+⌥+F12 | すべての参照を検索 |
 
+
+最近見つけたVSCodeのいい感じのコマンド
+https://qiita.com/xx2xyyy/items/2f5469fde29c5c39bbd7
+
