@@ -60,6 +60,7 @@ Markdown: Rename reference links
 | Ctrl+G | 指定行番号に移動  |
 | ⌘+P | 指定ファイルに移動（クイックオープン）|
 | ⌘+Shift+O | ファイル内のシンボルを表示 |
+| ⌘+Shift+O+: | ファイル内のシンボルを整理 |
 | shift+fn+⌥+F12 | すべての参照を検索 |
 | ⌃ + ⌥ | 型を表示 |
 
